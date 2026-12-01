@@ -28,8 +28,8 @@ lang: es
 timezone: Europe/Madrid
 baseurl: "/actividad21-1A" # the subpath of your site, e.g. /blog
 url: "https://MateoGc112.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
-github_username:  jekyll
+twitter_username: Mati112
+github_username:  MateoGc112
 
 github_username: MateoGc112
 twitter_username: Mattix
