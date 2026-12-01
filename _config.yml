@@ -27,7 +27,7 @@ description: >- # this means to ignore newlines until "baseurl:"
 lang: es
 timezone: Europe/Madrid
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://main.d1b6yrg3ru9ksw.amplifyapp.com" # the base hostname & protocol for your site, e.g. http://example.com
+url: "http://iaw-actividad21-1b-gutierrez-mateo.s3-website-us-east-1.amazonaws.com" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: jekyllrb
 github_username:  jekyll
 
