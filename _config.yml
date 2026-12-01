@@ -26,8 +26,8 @@ description: >- # this means to ignore newlines until "baseurl:"
   servidores web, contenedores y despliegue.
 lang: es
 timezone: Europe/Madrid
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "/actividad21-1A" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/actividad21-1A" # the subpath of your site, e.g. /blog
+url: "https://MateoGc112.github.io"# the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: jekyllrb
 github_username:  jekyll
 
