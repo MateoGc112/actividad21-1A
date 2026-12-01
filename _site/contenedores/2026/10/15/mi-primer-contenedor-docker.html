@@ -10,23 +10,23 @@
 <meta property="og:locale" content="es" />
 <meta name="description" content="Blog de prácticas del módulo Implantación de Aplicaciones Web: servidores web, contenedores y despliegue." />
 <meta name="twitter:description" property="og:description" content="Blog de prácticas del módulo Implantación de Aplicaciones Web: servidores web, contenedores y despliegue." />
-<link rel="canonical" href="http://iaw-actividad21-1b-gutierrez-mateo.s3-website-us-east-1.amazonaws.com/contenedores/2026/10/15/mi-primer-contenedor-docker.html" />
-<meta property="og:url" content="http://iaw-actividad21-1b-gutierrez-mateo.s3-website-us-east-1.amazonaws.com/contenedores/2026/10/15/mi-primer-contenedor-docker.html" />
+<link rel="canonical" href="https://mateogc112.github.io/actividad21-1A/contenedores/2026/10/15/mi-primer-contenedor-docker.html" />
+<meta property="og:url" content="https://mateogc112.github.io/actividad21-1A/contenedores/2026/10/15/mi-primer-contenedor-docker.html" />
 <meta property="og:site_name" content="Apuntes de IAW" />
-<meta property="og:image" content="http://iaw-actividad21-1b-gutierrez-mateo.s3-website-us-east-1.amazonaws.com/contenedores/2026/10/15/assets/images/posts/docker/portada-docker.jpg" />
+<meta property="og:image" content="https://mateogc112.github.io/actividad21-1A/contenedores/2026/10/15/assets/images/posts/docker/portada-docker.jpg" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2026-10-15T21:00:00+02:00" />
 <meta property="article:modified_time" content="2026-10-15T21:00:00+02:00" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="http://iaw-actividad21-1b-gutierrez-mateo.s3-website-us-east-1.amazonaws.com/contenedores/2026/10/15/assets/images/posts/docker/portada-docker.jpg" />
+<meta name="twitter:image" content="https://mateogc112.github.io/actividad21-1A/contenedores/2026/10/15/assets/images/posts/docker/portada-docker.jpg" />
 <meta name="twitter:title" content="Mi primer contenedor Docker" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Mateo Gutierrez"},"dateModified":"2026-10-15T21:00:00+02:00","datePublished":"2026-10-15T21:00:00+02:00","description":"Blog de prácticas del módulo Implantación de Aplicaciones Web: servidores web, contenedores y despliegue.","headline":"Mi primer contenedor Docker","image":"http://iaw-actividad21-1b-gutierrez-mateo.s3-website-us-east-1.amazonaws.com/contenedores/2026/10/15/assets/images/posts/docker/portada-docker.jpg","mainEntityOfPage":{"@type":"WebPage","@id":"http://iaw-actividad21-1b-gutierrez-mateo.s3-website-us-east-1.amazonaws.com/contenedores/2026/10/15/mi-primer-contenedor-docker.html"},"url":"http://iaw-actividad21-1b-gutierrez-mateo.s3-website-us-east-1.amazonaws.com/contenedores/2026/10/15/mi-primer-contenedor-docker.html"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Mateo Gutierrez"},"dateModified":"2026-10-15T21:00:00+02:00","datePublished":"2026-10-15T21:00:00+02:00","description":"Blog de prácticas del módulo Implantación de Aplicaciones Web: servidores web, contenedores y despliegue.","headline":"Mi primer contenedor Docker","image":"https://mateogc112.github.io/actividad21-1A/contenedores/2026/10/15/assets/images/posts/docker/portada-docker.jpg","mainEntityOfPage":{"@type":"WebPage","@id":"https://mateogc112.github.io/actividad21-1A/contenedores/2026/10/15/mi-primer-contenedor-docker.html"},"url":"https://mateogc112.github.io/actividad21-1A/contenedores/2026/10/15/mi-primer-contenedor-docker.html"}</script>
 <!-- End Jekyll SEO tag -->
-<link rel="stylesheet" href="/assets/main.css"><link type="application/atom+xml" rel="alternate" href="http://iaw-actividad21-1b-gutierrez-mateo.s3-website-us-east-1.amazonaws.com/feed.xml" title="Apuntes de IAW" /></head>
+<link rel="stylesheet" href="/actividad21-1A/assets/main.css"><link type="application/atom+xml" rel="alternate" href="https://mateogc112.github.io/actividad21-1A/feed.xml" title="Apuntes de IAW" /></head>
 <body><header class="site-header" role="banner">
 
-  <div class="wrapper"><a class="site-title" rel="author" href="/">Apuntes de IAW</a><nav class="site-nav">
+  <div class="wrapper"><a class="site-title" rel="author" href="/actividad21-1A/">Apuntes de IAW</a><nav class="site-nav">
         <input type="checkbox" id="nav-trigger" class="nav-trigger" />
         <label for="nav-trigger">
           <span class="menu-icon">
@@ -36,7 +36,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about/">Sobre mí</a><a class="page-link" href="/contacto/">Contacto</a><a class="page-link" href="/proyectos/">Proyectos</a></div>
+        <div class="trigger"><a class="page-link" href="/actividad21-1A/about/">Sobre mí</a><a class="page-link" href="/actividad21-1A/contacto/">Contacto</a><a class="page-link" href="/actividad21-1A/proyectos/">Proyectos</a></div>
       </nav></div>
 </header>
 <main class="page-content" aria-label="Content">
@@ -51,7 +51,7 @@
   </header>
 
   <div class="post-content e-content" itemprop="articleBody">
-    <p><img src="/assets/images/posts/docker/portada-docker.jpg" alt="page.imagen_alt" /></p>
+    <p><img src="/actividad21-1A/assets/images/posts/docker/portada-docker.jpg" alt="page.imagen_alt" /></p>
 
 <p>Levantamos un servidor Nginx dentro de un contenedor en un solo comando.</p>
 
@@ -63,14 +63,14 @@ curl <span class="nt">-I</span> http://localhost:8080
 
 <h2 id="cómo-funciona">Cómo funciona</h2>
 
-<p><img src="/assets/images/docker.png" alt="Foto de docker" /></p>
+<p><img src="/actividad21-1A/assets/images/docker.png" alt="Foto de docker" /></p>
 
-  </div><a class="u-url" href="/contenedores/2026/10/15/mi-primer-contenedor-docker.html" hidden></a>
+  </div><a class="u-url" href="/actividad21-1A/contenedores/2026/10/15/mi-primer-contenedor-docker.html" hidden></a>
 </article>
 
       </div>
     </main><footer class="site-footer h-card">
-  <data class="u-url" href="/"></data>
+  <data class="u-url" href="/actividad21-1A/"></data>
 
   <div class="wrapper">
 
@@ -82,7 +82,7 @@ curl <span class="nt">-I</span> http://localhost:8080
           <li class="p-name">Mateo Gutierrez</li><li><a class="u-email" href="mailto:mgutierrezc16@educantabria.es">mgutierrezc16@educantabria.es</a></li></ul>
       </div>
 
-      <div class="footer-col footer-col-2"><ul class="social-media-list"><li><a href="https://github.com/MateoGc112"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#github"></use></svg> <span class="username">MateoGc112</span></a></li><li><a href="https://www.twitter.com/Mattix"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#twitter"></use></svg> <span class="username">Mattix</span></a></li></ul>
+      <div class="footer-col footer-col-2"><ul class="social-media-list"><li><a href="https://github.com/MateoGc112"><svg class="svg-icon"><use xlink:href="/actividad21-1A/assets/minima-social-icons.svg#github"></use></svg> <span class="username">MateoGc112</span></a></li><li><a href="https://www.twitter.com/Mattix"><svg class="svg-icon"><use xlink:href="/actividad21-1A/assets/minima-social-icons.svg#twitter"></use></svg> <span class="username">Mattix</span></a></li></ul>
 </div>
 
       <div class="footer-col footer-col-3">
